@@ -4,10 +4,12 @@
 
 JanPulse is a B2B SaaS platform that provides real-time political intelligence for politicians and their campaign teams. It aggregates data from social media, news sources, and other platforms to give a comprehensive view of public sentiment and emerging issues.
 
+**Note**: This implementation uses a local AI model for sentiment analysis and NLP tasks, providing full control over data privacy and eliminating dependency on external API services.
+
 ## Features
 
 - **Mention Intelligence Feed**: Aggregate mentions from Twitter/X, Reddit, RSS news feeds, YouTube, and more
-- **Sentiment Analysis Engine**: AI-powered sentiment classification using OpenAI GPT or Google Cloud NLP
+- **Sentiment Analysis Engine**: AI-powered sentiment classification using a local AI model for full data privacy and offline capability
 - **Constituency Issue Radar**: NLP topic extraction and clustering to identify key issues
 - **Viral Talk Tracker**: Detection of viral content with alert system
 - **Social Media Analytics**: Performance tracking for politician's own social accounts
@@ -25,6 +27,7 @@ JanPulse is a B2B SaaS platform that provides real-time political intelligence f
 - Redis (cache and pub/sub)
 - Socket.io (real-time streaming)
 - BullMQ (job queues for ingestion and processing)
+- Local AI Model (for sentiment analysis and NLP tasks)
 
 ### Frontend
 - React + Vite
@@ -135,12 +138,15 @@ REDIS_URL=redis://localhost:6379
 JWT_SECRET=your_jwt_secret_here
 JWT_REFRESH_SECRET=your_refresh_secret_here
 
-# API Keys (optional for development)
+# API Keys (optional for external data sources)
 TWITTER_BEARER_TOKEN=
 REDDIT_CLIENT_ID=
 REDDIT_CLIENT_SECRET=
 YOUTUBE_API_KEY=
-OPENAI_API_KEY=
+
+# Local AI Model Configuration
+AI_MODEL_PATH=./models/sentiment_model.bin
+AI_MODEL_TYPE=local-transformer
 ```
 
 ### Client (.env)
