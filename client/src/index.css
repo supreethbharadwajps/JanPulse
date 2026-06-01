@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for JanPulse */
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.display-font {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.mono-font {
+  font-family: 'DM Mono', monospace;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1f2937;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4b5563;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
+
+/* Custom utility classes */
+.bg-dark {
+  background-color: #0A0E1A;
+}
+
+.bg-card {
+  background-color: #111827;
+}
+
+.border-default {
+  border-color: #1F2937;
+}
+
+.text-primary {
+  color: #3B82F6;
+}
+
+.text-positive {
+  color: #10B981;
+}
+
+.text-negative {
+  color: #EF4444;
+}
+
+.text-neutral {
+  color: #6B7280;
+}
+
+.text-viral {
+  color: #F59E0B;
+}
+
+/* Animation for loading spinners */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+/* Pulse animation for live indicators */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: .5;
+  }
+}
+
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out;
+}

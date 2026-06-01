@@ -1,0 +1,15 @@
+{
+  "short_name": "JanPulse",
+  "name": "JanPulse - Political Intelligence Platform",
+  "icons": [
+    {
+      "src": "src/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#3B82F6",
+  "background_color": "#0A0E1A"
+}

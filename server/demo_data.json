@@ -1,0 +1,719 @@
+{
+  "politicians": [
+    {
+      "id": "a1b2c3d4-0001-0001-0001-000000000001",
+      "name": "Tejasvi Surya",
+      "slug": "tejasvi-surya",
+      "aliases": ["Tejasvi", "BJP Tejasvi", "ತೇಜಸ್ವಿ ಸೂರ್ಯ", "Tejasvi Surya MP"],
+      "party": "BJP",
+      "constituency": "Bangalore South",
+      "state": "Karnataka",
+      "position": "Member of Parliament, Lok Sabha",
+      "twitter_handle": "Tejasvi_Surya",
+      "photo_url": "https://placehold.co/200x200?text=TS"
+    },
+    {
+      "id": "a1b2c3d4-0002-0002-0002-000000000002",
+      "name": "Thalapathy Vijay",
+      "slug": "vijay-tvk",
+      "aliases": ["Vijay", "TVK Vijay", "Thalapathy", "விஜய்", "TVK President"],
+      "party": "Tamilaga Vettri Kazhagam",
+      "constituency": "Tamil Nadu (State)",
+      "state": "Tamil Nadu",
+      "position": "President, Tamilaga Vettri Kazhagam",
+      "twitter_handle": "actorvijay",
+      "photo_url": "https://placehold.co/200x200?text=VJ"
+    }
+  ],
+
+  "tejasvi_surya": {
+    "sentiment_snapshots": [
+      { "date": "2025-04-17", "positive": 312, "negative": 189, "neutral": 143, "score": 58.2, "total": 644 },
+      { "date": "2025-04-18", "positive": 298, "negative": 201, "neutral": 157, "score": 55.1, "total": 656 },
+      { "date": "2025-04-19", "positive": 341, "negative": 178, "neutral": 132, "score": 61.4, "total": 651 },
+      { "date": "2025-04-20", "positive": 267, "negative": 234, "neutral": 168, "score": 50.9, "total": 669 },
+      { "date": "2025-04-21", "positive": 389, "negative": 156, "neutral": 119, "score": 68.7, "total": 664 },
+      { "date": "2025-04-22", "positive": 421, "negative": 143, "neutral": 128, "score": 71.2, "total": 692 },
+      { "date": "2025-04-23", "positive": 445, "negative": 131, "neutral": 112, "score": 73.5, "total": 688 },
+      { "date": "2025-04-24", "positive": 398, "negative": 167, "neutral": 143, "score": 66.1, "total": 708 },
+      { "date": "2025-04-25", "positive": 367, "negative": 189, "neutral": 158, "score": 61.8, "total": 714 },
+      { "date": "2025-04-26", "positive": 312, "negative": 231, "neutral": 178, "score": 54.2, "total": 721 },
+      { "date": "2025-04-27", "positive": 287, "negative": 256, "neutral": 191, "score": 50.1, "total": 734 },
+      { "date": "2025-04-28", "positive": 341, "negative": 223, "neutral": 162, "score": 57.9, "total": 726 },
+      { "date": "2025-04-29", "positive": 378, "negative": 198, "neutral": 147, "score": 63.4, "total": 723 },
+      { "date": "2025-04-30", "positive": 402, "negative": 178, "neutral": 138, "score": 67.2, "total": 718 },
+      { "date": "2025-05-01", "positive": 356, "negative": 212, "neutral": 156, "score": 60.1, "total": 724 },
+      { "date": "2025-05-02", "positive": 289, "negative": 267, "neutral": 183, "score": 50.7, "total": 739 },
+      { "date": "2025-05-03", "positive": 312, "negative": 245, "neutral": 171, "score": 54.1, "total": 728 },
+      { "date": "2025-05-04", "positive": 445, "negative": 134, "neutral": 112, "score": 75.6, "total": 691 },
+      { "date": "2025-05-05", "positive": 467, "negative": 123, "neutral": 108, "score": 77.1, "total": 698 },
+      { "date": "2025-05-06", "positive": 389, "negative": 167, "neutral": 143, "score": 65.3, "total": 699 },
+      { "date": "2025-05-07", "positive": 312, "negative": 223, "neutral": 178, "score": 54.9, "total": 713 },
+      { "date": "2025-05-08", "positive": 356, "negative": 198, "neutral": 156, "score": 61.2, "total": 710 },
+      { "date": "2025-05-09", "positive": 401, "negative": 167, "neutral": 142, "score": 67.5, "total": 710 },
+      { "date": "2025-05-10", "positive": 423, "negative": 145, "neutral": 128, "score": 70.8, "total": 696 },
+      { "date": "2025-05-11", "positive": 389, "negative": 178, "neutral": 157, "score": 64.7, "total": 724 },
+      { "date": "2025-05-12", "positive": 356, "negative": 201, "neutral": 167, "score": 60.3, "total": 724 },
+      { "date": "2025-05-13", "positive": 378, "negative": 189, "neutral": 162, "score": 63.1, "total": 729 },
+      { "date": "2025-05-14", "positive": 412, "negative": 156, "neutral": 143, "score": 68.9, "total": 711 },
+      { "date": "2025-05-15", "positive": 434, "negative": 143, "neutral": 128, "score": 71.6, "total": 705 },
+      { "date": "2025-05-16", "positive": 445, "negative": 138, "neutral": 121, "score": 72.9, "total": 704 }
+    ],
+
+    "current_sentiment": {
+      "score": 72.9,
+      "label": "Positive",
+      "breakdown": {
+        "positive": 63.2,
+        "negative": 19.6,
+        "neutral": 17.2
+      },
+      "platform_breakdown": {
+        "twitter": { "score": 74.1, "volume": 312 },
+        "reddit": { "score": 58.3, "volume": 89 },
+        "news": { "score": 71.2, "volume": 234 },
+        "youtube": { "score": 69.8, "volume": 69 }
+      },
+      "delta_24h": "+4.2",
+      "delta_7d": "+8.1"
+    },
+
+    "mentions": [
+      {
+        "id": "m001",
+        "platform": "twitter",
+        "author": "@BengaluruVoice",
+        "content": "Tejasvi Surya finally responds to the Bellandur lake flooding issue. About time our MP took cognizance of the situation! #BangaloreSouth #TejasviSurya",
+        "sentiment": "positive",
+        "sentiment_score": 71,
+        "topics": ["infrastructure", "environment", "floods"],
+        "engagement_count": 892,
+        "is_viral": false,
+        "published_at": "2025-05-16T08:14:00Z",
+        "url": "https://twitter.com/example/1"
+      },
+      {
+        "id": "m002",
+        "platform": "reddit",
+        "author": "u/blr_techie_frustrated",
+        "content": "Can someone explain why Tejasvi Surya is more active on Twitter than in Parliament? His constituency has the worst traffic in India and he's busy doing press conferences.",
+        "sentiment": "negative",
+        "sentiment_score": 22,
+        "topics": ["infrastructure", "traffic", "accountability"],
+        "engagement_count": 1243,
+        "is_viral": true,
+        "published_at": "2025-05-16T07:32:00Z",
+        "url": "https://reddit.com/r/india/example"
+      },
+      {
+        "id": "m003",
+        "platform": "news",
+        "author": "The Hindu - Bangalore",
+        "content": "MP Tejasvi Surya pushes for accelerated metro expansion to Electronic City, meets BMRCL officials to discuss phase 3 alignment through Jayanagar and BTM Layout.",
+        "sentiment": "positive",
+        "sentiment_score": 80,
+        "topics": ["metro", "infrastructure", "development"],
+        "engagement_count": 456,
+        "is_viral": false,
+        "published_at": "2025-05-16T06:45:00Z",
+        "url": "https://thehindu.com/example"
+      },
+      {
+        "id": "m004",
+        "platform": "twitter",
+        "author": "@YouthForKarnataka",
+        "content": "Tejasvi Surya's speech on job creation in tech corridor is exactly what Bengaluru youth needed to hear. ₹5000 crore investment announcement is huge! 🚀 #BJP #Karnataka",
+        "sentiment": "positive",
+        "sentiment_score": 89,
+        "topics": ["employment", "tech", "investment"],
+        "engagement_count": 2341,
+        "is_viral": true,
+        "published_at": "2025-05-15T18:23:00Z",
+        "url": "https://twitter.com/example/2"
+      },
+      {
+        "id": "m005",
+        "platform": "reddit",
+        "author": "u/jayanagar_uncle",
+        "content": "Solid waste management in JP Nagar is a joke. Tejasvi Surya has been MP for 6 years and nothing has improved. Garbage overflows every 3 days near 24th main.",
+        "sentiment": "negative",
+        "sentiment_score": 18,
+        "topics": ["sanitation", "waste", "local-issues"],
+        "engagement_count": 678,
+        "is_viral": false,
+        "published_at": "2025-05-15T14:11:00Z",
+        "url": "https://reddit.com/r/bangalore/example"
+      },
+      {
+        "id": "m006",
+        "platform": "youtube",
+        "author": "Priya_BLR_Vlogger",
+        "content": "Attended the town hall with Tejasvi Surya today. Finally a politician who listens! He took notes on every single road pothole complaint. Impressed 👍",
+        "sentiment": "positive",
+        "sentiment_score": 84,
+        "topics": ["roads", "governance", "townhall"],
+        "engagement_count": 1120,
+        "is_viral": false,
+        "published_at": "2025-05-15T12:00:00Z",
+        "url": "https://youtube.com/example"
+      },
+      {
+        "id": "m007",
+        "platform": "news",
+        "author": "Deccan Herald",
+        "content": "Tejasvi Surya raises Cauvery water issue in Parliament, demands Centre mediate between Karnataka and Tamil Nadu. Opposition demands action, not speeches.",
+        "sentiment": "neutral",
+        "sentiment_score": 51,
+        "topics": ["cauvery", "water", "parliament"],
+        "engagement_count": 892,
+        "is_viral": false,
+        "published_at": "2025-05-15T09:30:00Z",
+        "url": "https://deccanherald.com/example"
+      },
+      {
+        "id": "m008",
+        "platform": "twitter",
+        "author": "@OppositionKA",
+        "content": "Tejasvi Surya promised 10 flyovers in 2019. 5 years later, only 1 complete. Where is the accountability? #BangaloreSouth #FailedPromises",
+        "sentiment": "negative",
+        "sentiment_score": 12,
+        "topics": ["infrastructure", "accountability", "promises"],
+        "engagement_count": 3456,
+        "is_viral": true,
+        "published_at": "2025-05-14T21:15:00Z",
+        "url": "https://twitter.com/example/3"
+      },
+      {
+        "id": "m009",
+        "platform": "news",
+        "author": "Times of India Bangalore",
+        "content": "BJP MP Tejasvi Surya secures ₹820 crore for Bengaluru South under Smart City Mission. Funds to be used for underground drainage and road widening.",
+        "sentiment": "positive",
+        "sentiment_score": 82,
+        "topics": ["development", "smart-city", "infrastructure"],
+        "engagement_count": 1231,
+        "is_viral": false,
+        "published_at": "2025-05-14T11:20:00Z",
+        "url": "https://timesofindia.com/example"
+      },
+      {
+        "id": "m010",
+        "platform": "reddit",
+        "author": "u/BTM_Resident_2023",
+        "content": "Tejasvi Surya's constituency office actually helped resolve my BBMP issue in 2 days. Pleasantly surprised. Not a BJP voter but credit where it's due.",
+        "sentiment": "positive",
+        "sentiment_score": 77,
+        "topics": ["governance", "constituency-service", "BBMP"],
+        "engagement_count": 445,
+        "is_viral": false,
+        "published_at": "2025-05-13T16:45:00Z",
+        "url": "https://reddit.com/r/bangalore/example2"
+      }
+    ],
+
+    "constituency_issues": [
+      { "category": "Infrastructure", "label": "Bengaluru road potholes & flooding", "mention_count": 2341, "sentiment_score": 28, "is_emerging": false, "trend": "stable" },
+      { "category": "Traffic", "label": "ORR & Electronic City congestion", "mention_count": 1892, "sentiment_score": 21, "is_emerging": true, "trend": "rising" },
+      { "category": "Environment", "label": "Bellandur & Varthur lake pollution", "mention_count": 1654, "sentiment_score": 19, "is_emerging": false, "trend": "stable" },
+      { "category": "Water", "label": "Cauvery water shortage in south zones", "mention_count": 1342, "sentiment_score": 24, "is_emerging": true, "trend": "rising" },
+      { "category": "Development", "label": "Metro Phase 3 expansion delays", "mention_count": 987, "sentiment_score": 45, "is_emerging": false, "trend": "stable" },
+      { "category": "Employment", "label": "IT sector layoffs & startup ecosystem", "mention_count": 876, "sentiment_score": 38, "is_emerging": true, "trend": "rising" },
+      { "category": "Sanitation", "label": "Solid waste management JP Nagar", "mention_count": 654, "sentiment_score": 22, "is_emerging": false, "trend": "stable" },
+      { "category": "Education", "label": "NEET coaching centres controversy", "mention_count": 543, "sentiment_score": 41, "is_emerging": false, "trend": "declining" }
+    ],
+
+    "social_posts": [
+      {
+        "platform": "twitter",
+        "date": "2025-05-16",
+        "content": "Bengaluru deserves world-class infrastructure. Glad to announce ₹820Cr Smart City funds for south Bengaluru — underground drainage, road widening, and street lighting on 34 main roads. 🙏",
+        "impressions": 234567,
+        "reach": 189000,
+        "likes": 8923,
+        "shares": 2341,
+        "comments": 891,
+        "response_bias": { "positive": 71, "negative": 19, "neutral": 10 }
+      },
+      {
+        "platform": "twitter",
+        "date": "2025-05-14",
+        "content": "Raised the Cauvery water dispute in Parliament today. Karnataka's rightful share cannot be compromised. Full thread 👇 #Cauvery #Karnataka",
+        "impressions": 178000,
+        "reach": 145000,
+        "likes": 6712,
+        "shares": 1934,
+        "comments": 1203,
+        "response_bias": { "positive": 65, "negative": 26, "neutral": 9 }
+      },
+      {
+        "platform": "twitter",
+        "date": "2025-05-12",
+        "content": "Met BMRCL officials today to discuss metro alignment through BTM-JP Nagar-Banashankari. Phase 3 must serve Bengaluru South residents who commute daily. Progress update: 🧵",
+        "impressions": 123000,
+        "reach": 98000,
+        "likes": 4521,
+        "shares": 1123,
+        "comments": 456,
+        "response_bias": { "positive": 78, "negative": 13, "neutral": 9 }
+      },
+      {
+        "platform": "twitter",
+        "date": "2025-05-10",
+        "content": "Spoke at the Bengaluru Tech Summit on India's semiconductor ambitions. ₹5000Cr investment in Karnataka's chip design ecosystem will create 40,000 jobs by 2027.",
+        "impressions": 312000,
+        "reach": 267000,
+        "likes": 12430,
+        "shares": 4560,
+        "comments": 1870,
+        "response_bias": { "positive": 82, "negative": 11, "neutral": 7 }
+      },
+      {
+        "platform": "twitter",
+        "date": "2025-05-08",
+        "content": "Visited flood-affected areas in Bommanahalli ward. This is unacceptable. I've written to BBMP Commissioner demanding immediate stormwater drain desilting before next monsoon.",
+        "impressions": 89000,
+        "reach": 72000,
+        "likes": 3210,
+        "shares": 890,
+        "comments": 678,
+        "response_bias": { "positive": 58, "negative": 31, "neutral": 11 }
+      }
+    ],
+
+    "weekly_social_performance": [
+      { "week": "Apr 14", "impressions": 890000, "engagement": 23400 },
+      { "week": "Apr 21", "impressions": 1020000, "engagement": 28900 },
+      { "week": "Apr 28", "impressions": 945000, "engagement": 25600 },
+      { "week": "May 5", "impressions": 1140000, "engagement": 31200 },
+      { "week": "May 12", "impressions": 1230000, "engagement": 34500 }
+    ],
+
+    "follower_growth": [
+      { "date": "2025-01", "twitter": 1240000, "instagram": 456000, "facebook": 890000 },
+      { "date": "2025-02", "twitter": 1289000, "instagram": 478000, "facebook": 902000 },
+      { "date": "2025-03", "twitter": 1341000, "instagram": 501000, "facebook": 918000 },
+      { "date": "2025-04", "twitter": 1398000, "instagram": 534000, "facebook": 934000 },
+      { "date": "2025-05", "twitter": 1445000, "instagram": 562000, "facebook": 948000 }
+    ],
+
+    "viral_items": [
+      {
+        "id": "v001",
+        "platform": "reddit",
+        "content": "Can someone explain why Tejasvi Surya is more active on Twitter than in Parliament? His constituency has the worst traffic in India and he's busy doing press conferences.",
+        "author": "u/blr_techie_frustrated",
+        "engagement_count": 1243,
+        "virality_score": 87,
+        "sentiment": "negative",
+        "velocity": "+342% in 3h",
+        "published_at": "2025-05-16T07:32:00Z"
+      },
+      {
+        "id": "v002",
+        "platform": "twitter",
+        "content": "Tejasvi Surya's speech on job creation in tech corridor is exactly what Bengaluru youth needed to hear. ₹5000 crore investment announcement is huge!",
+        "author": "@YouthForKarnataka",
+        "engagement_count": 2341,
+        "virality_score": 92,
+        "sentiment": "positive",
+        "velocity": "+589% in 6h",
+        "published_at": "2025-05-15T18:23:00Z"
+      },
+      {
+        "id": "v003",
+        "platform": "twitter",
+        "content": "Tejasvi Surya promised 10 flyovers in 2019. 5 years later, only 1 complete. Where is the accountability? #BangaloreSouth #FailedPromises",
+        "author": "@OppositionKA",
+        "engagement_count": 3456,
+        "virality_score": 95,
+        "sentiment": "negative",
+        "velocity": "+1200% in 12h",
+        "published_at": "2025-05-14T21:15:00Z"
+      }
+    ],
+
+    "opposition_comparison": [
+      { "name": "Tejasvi Surya", "party": "BJP", "sentiment_score": 72.9, "mention_volume": 14230 },
+      { "name": "Sowmya Reddy", "party": "INC", "sentiment_score": 61.4, "mention_volume": 8900 },
+      { "name": "Rizwan Arshad", "party": "INC", "sentiment_score": 54.2, "mention_volume": 6700 },
+      { "name": "C.N. Manjunath", "party": "JD(S)", "sentiment_score": 48.9, "mention_volume": 4200 }
+    ],
+
+    "topics_cloud": [
+      { "text": "Metro Phase 3", "weight": 89 },
+      { "text": "Cauvery Water", "weight": 78 },
+      { "text": "IT Layoffs", "weight": 72 },
+      { "text": "BBMP Roads", "weight": 95 },
+      { "text": "Bellandur Lake", "weight": 68 },
+      { "text": "Smart City", "weight": 61 },
+      { "text": "BJP Karnataka", "weight": 84 },
+      { "text": "Bengaluru Floods", "weight": 91 },
+      { "text": "Semiconductor Hub", "weight": 54 },
+      { "text": "Traffic ORR", "weight": 87 },
+      { "text": "Namma Metro", "weight": 76 },
+      { "text": "Tech Summit", "weight": 63 },
+      { "text": "NEET", "weight": 47 },
+      { "text": "Parliament Speech", "weight": 59 }
+    ]
+  },
+
+  "vijay_tvk": {
+    "sentiment_snapshots": [
+      { "date": "2025-04-17", "positive": 4512, "negative": 1234, "neutral": 987, "score": 76.3, "total": 6733 },
+      { "date": "2025-04-18", "positive": 4891, "negative": 1102, "neutral": 876, "score": 79.1, "total": 6869 },
+      { "date": "2025-04-19", "positive": 5234, "negative": 987, "neutral": 765, "score": 82.0, "total": 6986 },
+      { "date": "2025-04-20", "positive": 4123, "negative": 1456, "neutral": 1087, "score": 70.2, "total": 6666 },
+      { "date": "2025-04-21", "positive": 5678, "negative": 890, "neutral": 723, "score": 84.5, "total": 7291 },
+      { "date": "2025-04-22", "positive": 6012, "negative": 812, "neutral": 698, "score": 86.2, "total": 7522 },
+      { "date": "2025-04-23", "positive": 5890, "negative": 867, "neutral": 756, "score": 85.1, "total": 7513 },
+      { "date": "2025-04-24", "positive": 5234, "negative": 1023, "neutral": 867, "score": 80.7, "total": 7124 },
+      { "date": "2025-04-25", "positive": 4789, "negative": 1234, "neutral": 987, "score": 77.0, "total": 7010 },
+      { "date": "2025-04-26", "positive": 4312, "negative": 1456, "neutral": 1102, "score": 72.3, "total": 6870 },
+      { "date": "2025-04-27", "positive": 3987, "negative": 1678, "neutral": 1234, "score": 67.8, "total": 6899 },
+      { "date": "2025-04-28", "positive": 4534, "negative": 1345, "neutral": 1023, "score": 74.1, "total": 6902 },
+      { "date": "2025-04-29", "positive": 5012, "negative": 1102, "neutral": 876, "score": 79.5, "total": 6990 },
+      { "date": "2025-04-30", "positive": 5456, "negative": 987, "neutral": 812, "score": 82.6, "total": 7255 },
+      { "date": "2025-05-01", "positive": 6234, "negative": 789, "neutral": 654, "score": 87.3, "total": 7677 },
+      { "date": "2025-05-02", "positive": 5890, "negative": 876, "neutral": 723, "score": 85.4, "total": 7489 },
+      { "date": "2025-05-03", "positive": 5312, "negative": 987, "neutral": 801, "score": 81.2, "total": 7100 },
+      { "date": "2025-05-04", "positive": 6789, "negative": 654, "neutral": 543, "score": 89.7, "total": 7986 },
+      { "date": "2025-05-05", "positive": 7123, "negative": 612, "neutral": 512, "score": 91.1, "total": 8247 },
+      { "date": "2025-05-06", "positive": 6456, "negative": 712, "neutral": 598, "score": 88.0, "total": 7766 },
+      { "date": "2025-05-07", "positive": 5789, "negative": 867, "neutral": 723, "score": 84.1, "total": 7379 },
+      { "date": "2025-05-08", "positive": 5234, "negative": 987, "neutral": 812, "score": 80.3, "total": 7033 },
+      { "date": "2025-05-09", "positive": 5678, "negative": 876, "neutral": 712, "score": 83.5, "total": 7266 },
+      { "date": "2025-05-10", "positive": 6012, "negative": 789, "neutral": 634, "score": 86.4, "total": 7435 },
+      { "date": "2025-05-11", "positive": 5789, "negative": 845, "neutral": 678, "score": 84.6, "total": 7312 },
+      { "date": "2025-05-12", "positive": 5456, "negative": 923, "neutral": 756, "score": 82.1, "total": 7135 },
+      { "date": "2025-05-13", "positive": 5890, "negative": 834, "neutral": 678, "score": 85.3, "total": 7402 },
+      { "date": "2025-05-14", "positive": 6234, "negative": 745, "neutral": 612, "score": 87.8, "total": 7591 },
+      { "date": "2025-05-15", "positive": 6567, "negative": 698, "neutral": 578, "score": 89.2, "total": 7843 },
+      { "date": "2025-05-16", "positive": 6890, "negative": 654, "neutral": 534, "score": 90.5, "total": 8078 }
+    ],
+
+    "current_sentiment": {
+      "score": 90.5,
+      "label": "Strongly Positive",
+      "breakdown": {
+        "positive": 85.3,
+        "negative": 8.1,
+        "neutral": 6.6
+      },
+      "platform_breakdown": {
+        "twitter": { "score": 92.1, "volume": 4234 },
+        "reddit": { "score": 78.4, "volume": 1203 },
+        "news": { "score": 84.2, "volume": 1876 },
+        "youtube": { "score": 94.7, "volume": 765 }
+      },
+      "delta_24h": "+1.3",
+      "delta_7d": "+5.9"
+    },
+
+    "mentions": [
+      {
+        "id": "vm001",
+        "platform": "twitter",
+        "author": "@TVKMaanavar",
+        "content": "Thalapathy Vijay's TVK is the only party in Tamil Nadu speaking about NEET abolition with a clear legal strategy. Jai TVK! 🌟 #Thalapathy #TVK #NEETAbolish",
+        "sentiment": "positive",
+        "sentiment_score": 94,
+        "topics": ["NEET", "education", "TVK"],
+        "engagement_count": 18923,
+        "is_viral": true,
+        "published_at": "2025-05-16T07:45:00Z",
+        "url": "https://twitter.com/example/v1"
+      },
+      {
+        "id": "vm002",
+        "platform": "reddit",
+        "author": "u/TN_Politics_Watch",
+        "content": "Vijay's TVK is drawing massive crowds in tier 2 Tamil Nadu cities. The anti-corruption + Tamil pride combination is genuinely resonating. DMK should be worried.",
+        "sentiment": "positive",
+        "sentiment_score": 81,
+        "topics": ["TVK", "politics", "anti-corruption"],
+        "engagement_count": 2341,
+        "is_viral": false,
+        "published_at": "2025-05-16T06:20:00Z",
+        "url": "https://reddit.com/r/india/example"
+      },
+      {
+        "id": "vm003",
+        "platform": "news",
+        "author": "The Hindu - Chennai",
+        "content": "TVK President Vijay announces ₹2 lakh per year scheme for women homemakers if TVK comes to power. Policy document released for public feedback.",
+        "sentiment": "positive",
+        "sentiment_score": 87,
+        "topics": ["women-welfare", "policy", "TVK"],
+        "engagement_count": 5670,
+        "is_viral": false,
+        "published_at": "2025-05-16T05:00:00Z",
+        "url": "https://thehindu.com/example"
+      },
+      {
+        "id": "vm004",
+        "platform": "youtube",
+        "author": "TamilanTV",
+        "content": "TVK rally in Madurai had 3 lakh people! Thalapathy addressed key issues — employment, NEET, water scarcity. Comments section full of people saying this is real change.",
+        "sentiment": "positive",
+        "sentiment_score": 96,
+        "topics": ["rally", "employment", "NEET"],
+        "engagement_count": 34560,
+        "is_viral": true,
+        "published_at": "2025-05-15T19:00:00Z",
+        "url": "https://youtube.com/example"
+      },
+      {
+        "id": "vm005",
+        "platform": "twitter",
+        "author": "@DMK_Supporter_Official",
+        "content": "Vijay is a film star playing politics. TVK has no grassroots organization. Let's see how many seats they win in local body elections first. #TamilNadu #Politics",
+        "sentiment": "negative",
+        "sentiment_score": 23,
+        "topics": ["credibility", "organization", "elections"],
+        "engagement_count": 4321,
+        "is_viral": false,
+        "published_at": "2025-05-15T16:30:00Z",
+        "url": "https://twitter.com/example/v2"
+      },
+      {
+        "id": "vm006",
+        "platform": "reddit",
+        "author": "u/Coimbatore_Voter",
+        "content": "Attended a TVK ward-level meeting yesterday. Very organized, policy-focused discussion. Nothing like the usual party meetings. Vijay might actually be serious about this.",
+        "sentiment": "positive",
+        "sentiment_score": 83,
+        "topics": ["TVK", "organization", "governance"],
+        "engagement_count": 1892,
+        "is_viral": false,
+        "published_at": "2025-05-15T11:45:00Z",
+        "url": "https://reddit.com/r/india/example2"
+      },
+      {
+        "id": "vm007",
+        "platform": "news",
+        "author": "Dinamalar",
+        "content": "TVK's Cauvery water policy document receives praise from farmer associations across delta districts. Vijay's promise of equitable water allocation termed 'actionable' by experts.",
+        "sentiment": "positive",
+        "sentiment_score": 85,
+        "topics": ["cauvery", "agriculture", "water"],
+        "engagement_count": 3420,
+        "is_viral": false,
+        "published_at": "2025-05-14T10:00:00Z",
+        "url": "https://dinamalar.com/example"
+      },
+      {
+        "id": "vm008",
+        "platform": "twitter",
+        "author": "@TamilStudents_Forum",
+        "content": "Vijay's statement on NEET today is the most legally precise one from any Tamil politician. He isn't just calling for abolition — he has a legislative roadmap. #Thalapathy",
+        "sentiment": "positive",
+        "sentiment_score": 92,
+        "topics": ["NEET", "education", "legislation"],
+        "engagement_count": 22340,
+        "is_viral": true,
+        "published_at": "2025-05-14T08:30:00Z",
+        "url": "https://twitter.com/example/v3"
+      },
+      {
+        "id": "vm009",
+        "platform": "reddit",
+        "author": "u/skeptical_observer_tn",
+        "content": "I want to believe TVK is different, but every party says the same things before elections. Vijay needs to win some elections first before I take the policy documents seriously.",
+        "sentiment": "neutral",
+        "sentiment_score": 48,
+        "topics": ["skepticism", "elections", "credibility"],
+        "engagement_count": 987,
+        "is_viral": false,
+        "published_at": "2025-05-13T15:20:00Z",
+        "url": "https://reddit.com/r/india/example3"
+      },
+      {
+        "id": "vm010",
+        "platform": "news",
+        "author": "NDTV Tamil",
+        "content": "Vijay's TVK membership crosses 1 crore in 18 months. Political analysts call it the fastest growing regional party since AIADMK's rise in the 1970s.",
+        "sentiment": "positive",
+        "sentiment_score": 88,
+        "topics": ["TVK", "membership", "growth"],
+        "engagement_count": 6780,
+        "is_viral": false,
+        "published_at": "2025-05-13T09:00:00Z",
+        "url": "https://ndtv.com/example"
+      }
+    ],
+
+    "constituency_issues": [
+      { "category": "Education", "label": "NEET abolition in Tamil Nadu", "mention_count": 18923, "sentiment_score": 88, "is_emerging": false, "trend": "stable" },
+      { "category": "Employment", "label": "Youth unemployment in Tamil Nadu", "mention_count": 14234, "sentiment_score": 31, "is_emerging": true, "trend": "rising" },
+      { "category": "Water", "label": "Cauvery river water allocation", "mention_count": 12456, "sentiment_score": 35, "is_emerging": false, "trend": "stable" },
+      { "category": "Agriculture", "label": "Farmer distress — delta districts", "mention_count": 10234, "sentiment_score": 28, "is_emerging": true, "trend": "rising" },
+      { "category": "Tamil Identity", "label": "Tamil language rights & culture", "mention_count": 9876, "sentiment_score": 71, "is_emerging": false, "trend": "stable" },
+      { "category": "Anti-Corruption", "label": "Sand mining and contractor corruption", "mention_count": 8765, "sentiment_score": 22, "is_emerging": true, "trend": "rising" },
+      { "category": "Women Welfare", "label": "Women safety & economic empowerment", "mention_count": 7654, "sentiment_score": 67, "is_emerging": false, "trend": "stable" },
+      { "category": "Infrastructure", "label": "Chennai floods & stormwater drains", "mention_count": 6543, "sentiment_score": 24, "is_emerging": false, "trend": "declining" }
+    ],
+
+    "social_posts": [
+      {
+        "platform": "twitter",
+        "date": "2025-05-16",
+        "content": "NEET என்பது தமிழ் மாணவர்களின் கனவுகளை கொல்லும் கொள்கை. TVK ஆட்சிக்கு வந்தால் 100 நாட்களில் NEET ஒழிப்புக்கான சட்டமசோதா கொண்டு வருவோம். #NEET #TVK",
+        "impressions": 2345678,
+        "reach": 1987000,
+        "likes": 89230,
+        "shares": 34560,
+        "comments": 12340,
+        "response_bias": { "positive": 88, "negative": 7, "neutral": 5 }
+      },
+      {
+        "platform": "twitter",
+        "date": "2025-05-14",
+        "content": "TVK's Women's Wing policy: ₹2,00,000 per year for homemakers. Because the woman who runs the household economy deserves recognition — and a salary. Full policy at tvk.org",
+        "impressions": 1876000,
+        "reach": 1543000,
+        "likes": 76540,
+        "shares": 28900,
+        "comments": 9870,
+        "response_bias": { "positive": 91, "negative": 5, "neutral": 4 }
+      },
+      {
+        "platform": "twitter",
+        "date": "2025-05-12",
+        "content": "Madurai rally was historic. 3 lakh voices. One message: Tamil Nadu deserves better governance, corruption-free administration, and a future for our children. Thank you Madurai! 🙏",
+        "impressions": 3456000,
+        "reach": 2987000,
+        "likes": 134000,
+        "shares": 56700,
+        "comments": 23400,
+        "response_bias": { "positive": 94, "negative": 4, "neutral": 2 }
+      },
+      {
+        "platform": "twitter",
+        "date": "2025-05-10",
+        "content": "Cauvery belongs to Tamil farmers. TVK's water policy: an independent expert commission, river authority reform, and a 10-year delta agriculture revival plan.",
+        "impressions": 1234000,
+        "reach": 987000,
+        "likes": 45670,
+        "shares": 18900,
+        "comments": 7890,
+        "response_bias": { "positive": 86, "negative": 9, "neutral": 5 }
+      },
+      {
+        "platform": "twitter",
+        "date": "2025-05-08",
+        "content": "TVK has 1 crore members in 18 months. This is not fanbase. This is a movement. Every member is a volunteer, a voice, and a promise to Tamil Nadu. #TVK1Crore",
+        "impressions": 4567000,
+        "reach": 3987000,
+        "likes": 189000,
+        "shares": 78900,
+        "comments": 34500,
+        "response_bias": { "positive": 95, "negative": 3, "neutral": 2 }
+      }
+    ],
+
+    "weekly_social_performance": [
+      { "week": "Apr 14", "impressions": 8900000, "engagement": 456000 },
+      { "week": "Apr 21", "impressions": 11200000, "engagement": 589000 },
+      { "week": "Apr 28", "impressions": 9800000, "engagement": 512000 },
+      { "week": "May 5", "impressions": 13400000, "engagement": 698000 },
+      { "week": "May 12", "impressions": 15600000, "engagement": 789000 }
+    ],
+
+    "follower_growth": [
+      { "date": "2025-01", "twitter": 12400000, "instagram": 8900000, "facebook": 7600000 },
+      { "date": "2025-02", "twitter": 13100000, "instagram": 9400000, "facebook": 7900000 },
+      { "date": "2025-03", "twitter": 13900000, "instagram": 10100000, "facebook": 8200000 },
+      { "date": "2025-04", "twitter": 14800000, "instagram": 10900000, "facebook": 8600000 },
+      { "date": "2025-05", "twitter": 15700000, "instagram": 11700000, "facebook": 9000000 }
+    ],
+
+    "viral_items": [
+      {
+        "id": "vv001",
+        "platform": "youtube",
+        "content": "TVK rally in Madurai had 3 lakh people! Thalapathy addressed key issues — employment, NEET, water scarcity.",
+        "author": "TamilanTV",
+        "engagement_count": 34560,
+        "virality_score": 98,
+        "sentiment": "positive",
+        "velocity": "+4200% in 8h",
+        "published_at": "2025-05-15T19:00:00Z"
+      },
+      {
+        "id": "vv002",
+        "platform": "twitter",
+        "content": "Vijay's statement on NEET today is the most legally precise one from any Tamil politician. He has a legislative roadmap.",
+        "author": "@TamilStudents_Forum",
+        "engagement_count": 22340,
+        "virality_score": 96,
+        "sentiment": "positive",
+        "velocity": "+3100% in 12h",
+        "published_at": "2025-05-14T08:30:00Z"
+      },
+      {
+        "id": "vv003",
+        "platform": "twitter",
+        "content": "TVK has 1 crore members in 18 months. This is not fanbase. This is a movement.",
+        "author": "@TVKMaanavar",
+        "engagement_count": 18923,
+        "virality_score": 94,
+        "sentiment": "positive",
+        "velocity": "+2800% in 6h",
+        "published_at": "2025-05-16T07:45:00Z"
+      }
+    ],
+
+    "opposition_comparison": [
+      { "name": "Thalapathy Vijay (TVK)", "party": "TVK", "sentiment_score": 90.5, "mention_volume": 98230 },
+      { "name": "M.K. Stalin", "party": "DMK", "sentiment_score": 58.3, "mention_volume": 45670 },
+      { "name": "Edappadi K. Palaniswami", "party": "AIADMK", "sentiment_score": 42.1, "mention_volume": 32450 },
+      { "name": "Annamalai", "party": "BJP Tamil Nadu", "sentiment_score": 51.7, "mention_volume": 28900 }
+    ],
+
+    "topics_cloud": [
+      { "text": "NEET Abolish", "weight": 98 },
+      { "text": "Thalapathy", "weight": 95 },
+      { "text": "TVK", "weight": 99 },
+      { "text": "Cauvery", "weight": 82 },
+      { "text": "Women Salary", "weight": 76 },
+      { "text": "Tamil Identity", "weight": 85 },
+      { "text": "1 Crore Members", "weight": 91 },
+      { "text": "Anti-Corruption", "weight": 88 },
+      { "text": "Madurai Rally", "weight": 93 },
+      { "text": "Youth Employment", "weight": 79 },
+      { "text": "Farmer Rights", "weight": 72 },
+      { "text": "Tamil Nadu CM", "weight": 84 },
+      { "text": "DMK vs TVK", "weight": 67 },
+      { "text": "Education Reform", "weight": 77 }
+    ]
+  },
+
+  "national_pulse": {
+    "trending_topics": [
+      { "topic": "India-Pakistan ceasefire", "volume": 892000, "sentiment": "neutral", "delta": "+340%" },
+      { "topic": "NEET 2025 results", "volume": 456000, "sentiment": "negative", "delta": "+180%" },
+      { "topic": "Budget 2025 mid-year review", "volume": 234000, "sentiment": "neutral", "delta": "+90%" },
+      { "topic": "Northeast monsoon forecast", "volume": 187000, "sentiment": "neutral", "delta": "+120%" },
+      { "topic": "Startup India funding round", "volume": 156000, "sentiment": "positive", "delta": "+67%" },
+      { "topic": "Supreme Court electoral bonds ruling", "volume": 145000, "sentiment": "negative", "delta": "+210%" },
+      { "topic": "India GDP Q1 2025", "volume": 123000, "sentiment": "positive", "delta": "+45%" },
+      { "topic": "Opposition unity talks", "volume": 112000, "sentiment": "neutral", "delta": "+88%" }
+    ],
+    "suggested_talking_points": {
+      "tejasvi_surya": [
+        "Bengaluru's metro expansion needs Centre funding — push for ₹12,000 crore allocation",
+        "Cauvery water dispute: position Karnataka's claim with Supreme Court timeline",
+        "Semiconductor hub: connect national policy to Karnataka jobs story",
+        "Monsoon preparedness: pre-empt Bengaluru flood narrative with actionable BBMP plan",
+        "India-Pakistan ceasefire: national security stance to align with BJP's foreign policy wins"
+      ],
+      "vijay_tvk": [
+        "NEET 2025 results are out — perfect moment to re-state legislative roadmap for abolition",
+        "Electoral bonds ruling: position TVK as the clean-money party in Tamil Nadu",
+        "Monsoon forecast for Tamil Nadu delta: farmer preparedness message",
+        "GDP growth: question how it benefits TN farmers and unorganised workers",
+        "Opposition unity: TVK's independent stance while keeping state focus"
+      ]
+    }
+  }
+}
